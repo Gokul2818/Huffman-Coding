@@ -25,8 +25,12 @@ Step 5: Traverse the tree from the root, assigning 0 for every left branch and 1
 ## Program:
 
 ```python
+### EX : 11 Implementation of the Huffman Coding algorithm
+### Name : GOKUL S
+### Reg No : 212224240045 
+
 # Step 1: Get the input string
-input_string = "ARTIFICIAL INTELLIGENCE"  # Example input string
+input_string = "GOKUL S"  # Example input string
 ```
 ```python
 # Step 2: Calculate frequency of each character in the input string
@@ -81,7 +85,7 @@ for char, code in huffman_codes.items():
 
 ## Output:
 
-<img width="518" height="236" alt="Screenshot 2026-12-06 165838" src="https://github.com/user-attachments/assets/9894cac6-48e2-4b2a-97ee-dafe2b5ea382" />
+<img width="657" height="163" alt="Screenshot 2026-12-09 184050" src="https://github.com/user-attachments/assets/5bb8bcc6-5bb5-4a07-a7da-ba029ac6dc89" />
 
 
 ## Result
